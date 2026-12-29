@@ -1,5 +1,4 @@
-# EXPT-4-GENERATION-AND-DETECTION-OF-FM
-Generation and detection of Frequency Modulation (FM) using SCILAB. Demonstrates FM signal generation by varying the carrier frequency according to the message signal and recovering the original message signal using frequency demodulation. Includes simulation and waveform analysis.
+# EXPT-4-GENERATION-AND-DETECTION-OF-FM.
 # AIM: 
 To write a program for Frequency Modulation and Demodulation using SCILAB and to observe 
 and measure the frequency deviation and the modulation index of FM. 
@@ -50,9 +49,13 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/520c731f-ea00-4ee7-a822-8db162cc64d5" />
 
 # CALCULATION 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/33400a08-733b-46ae-a23d-338e37415723" />
 
 # MODEL GRAPH 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3070ac56-4d21-4786-b60e-a8c99bdb0f2e" />
 
 # RESULT
+ thus the Generation and detection of Frequency Modulation (FM) using SCILAB. Demonstrates FM signal generation by varying the carrier frequency according to the message signal and recovering the original message signal using frequency demodulation. Includes simulation and waveform analysis
